@@ -1,7 +1,9 @@
 # 나우다 제휴사 모집 안내 사이트
 
-정적 사이트(HTML/CSS/JS)입니다. 서버와 데이터베이스가 없고, 웹페이지에는 입력칸이 없습니다. 담당자 성명·연락처와 개인정보 동의는 신청 서식(PDF/DOCX)에서 받습니다.
-신청과 문의는 모두 nowda@ijto.or.kr 이메일로 받습니다.
+정적 사이트(HTML/CSS/JS)입니다. 서버와 데이터베이스가 없고, 웹페이지에는 입력칸이 없습니다.
+신청은 네이버폼(https://form.naver.com/response/Se_FugRZcUjuPn7nYma2QA)으로 받고, 문의는 nowda@ijto.or.kr 이메일과 064-740-6078로 받습니다.
+
+이전에 쓰던 이메일 접수 안내와 서식 받기 버튼은 `index.html`의 `#apply-mail` 블록에 `hidden`으로 감춰 두었습니다. 다시 쓰려면 `hidden`을 빼고 네이버폼 블록(`#apply`)을 감추세요. 서식 파일(`downloads/`)은 그대로 있습니다.
 
 ## 구성
 
@@ -10,7 +12,7 @@ index.html            제휴 제안 페이지 (한 페이지, 제안서 PPT 구�
 assets/nowda/         제안서 PPT에서 가져온 나우다 캐릭터·로고·배지·화면 이미지
 favicon.svg, share.jpg  탭 아이콘, 링크 공유 이미지
 assets/               이전 버전의 디자인 키트와 사진 (지금 페이지는 assets/nowda만 씀)
-downloads/            신청 서식 (PDF, HWPX, DOCX)
+downloads/            예전 신청 서식 (PDF, HWPX, DOCX, 지금 페이지에서는 감춤)
 form-source/          서식 원본: PDF용 HTML, 한글(HWPX) 생성 스크립트 (저장소에는 올리지 않음, 이 컴퓨터에만 있음)
 ```
 
